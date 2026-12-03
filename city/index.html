@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>City Chess</title>
+  <link rel="stylesheet" href="./club.css">
+  <script type="module" src="./club.js"></script>
+</head>
+<body>
+  <main class="club">
+    <header class="mast">
+      <div class="identity">
+        <span class="crest" aria-hidden="true"><i class="piece" data-piece="wn"></i></span>
+        <h1 id="title"></h1>
+      </div>
+      <label id="mode-label" class="activity"><span id="mode-caption"></span><select id="mode"></select></label>
+    </header>
+    <div class="layout">
+      <section class="arena" aria-labelledby="title">
+        <div class="player" id="far-player"></div>
+        <div class="frame"><div id="board" dir="ltr" role="group"></div></div>
+        <div class="player" id="near-player"></div>
+      </section>
+      <aside class="notes">
+        <section class="play-panel">
+          <h2 id="activity-title"></h2>
+          <h3 id="status" role="status" aria-live="polite" aria-atomic="true"></h3>
+          <p id="guidance"></p>
+          <p id="feedback" role="status"></p>
+          <div class="actions">
+            <button type="button" id="hint"></button>
+            <button type="button" id="undo"></button>
+            <button type="button" id="flip"></button>
+            <button type="button" id="reset"></button>
+          </div>
+        </section>
+        <section class="score-sheet" aria-labelledby="score-title">
+          <div class="sheet-title"><h2 id="score-title"></h2><span id="move-count"></span></div>
+          <div id="empty-log"></div>
+          <ol id="history" dir="ltr"></ol>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <dialog id="prompt">
+    <h2 id="prompt-title"></h2><div id="prompt-options"></div>
+    <button type="button" id="cancel"></button>
+  </dialog>
+</body>
+</html>

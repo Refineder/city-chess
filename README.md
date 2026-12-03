@@ -1,4 +1,20 @@
-# chess.js
+# Refineder City Chess
+
+شطرنج المدينة · City Chess
+
+Play against the computer, solve a daily mate-in-one puzzle, or share a board on one device. The board supports Arabic, English, touch and keyboard play. City residents can also challenge one another from the Games menu.
+
+## Run the standalone board
+
+From the repository root, run the following command and open [the board](http://localhost:8080/city/). Select Arabic with [the Arabic board link](http://localhost:8080/city/?lang=ar).
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+The static game lives in [city](city/). Its rules engine comes from the ESM distribution of [chess.js 1.4.0](https://github.com/jhlywa/chess.js/releases/tag/v1.4.0) under the [BSD 2-Clause license](city/LICENSE). The `city` branch contains the board and its activities. The `master` branch retains upstream history.
+
+## Upstream chess.js documentation
 
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/jhlywa/chess.js/node.js.yml)](https://github.com/jhlywa/chess.js/actions)
 [![npm](https://img.shields.io/npm/v/chess.js?color=blue)](https://www.npmjs.com/package/chess.js)
